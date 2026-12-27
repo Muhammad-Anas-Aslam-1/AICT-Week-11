@@ -1,0 +1,4 @@
+My First GitHub Project
+
+This is my first AICT Lab task.
+I am learning Git and GitHub.
